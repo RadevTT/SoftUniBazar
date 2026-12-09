@@ -1,0 +1,40 @@
+# Build files
+**/bin/
+**/obj/
+**/publish/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Test results
+TestResults/
+
+# Local configuration and secrets
+.env
+appsettings.Local.json
+secrets.json
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+
+# OS files
+Thumbs.db
+Desktop.ini
